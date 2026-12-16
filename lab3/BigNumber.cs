@@ -234,7 +234,6 @@ namespace EnemyEditor
             return sb.ToString();
         }
 
-
         private int BlockAt(int i) => i < number.Length ? number[i] : 0;
 
         private BigNumber ShiftAndAdd(int block)
