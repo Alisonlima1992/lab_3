@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <!-- Демо-данные: копируются рядом с exe и подхватываются при запуске -->
+  <ItemGroup>
+    <None Update="icons\**\*.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="enemies.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

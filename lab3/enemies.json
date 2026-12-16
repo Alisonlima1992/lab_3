@@ -1,0 +1,38 @@
+[
+  {
+    "Name": "Слизень",
+    "IconName": "slime.png",
+    "BaseLife": 10,
+    "LifeModifier": 1.08,
+    "BaseGold": 5,
+    "GoldModifier": 1.08,
+    "SpawnChance": 0.5
+  },
+  {
+    "Name": "Летучая мышь",
+    "IconName": "bat.png",
+    "BaseLife": 6,
+    "LifeModifier": 1.06,
+    "BaseGold": 4,
+    "GoldModifier": 1.06,
+    "SpawnChance": 0.3
+  },
+  {
+    "Name": "Призрак",
+    "IconName": "ghost.png",
+    "BaseLife": 20,
+    "LifeModifier": 1.1,
+    "BaseGold": 12,
+    "GoldModifier": 1.1,
+    "SpawnChance": 0.15
+  },
+  {
+    "Name": "Кот-босс",
+    "IconName": "cat.png",
+    "BaseLife": 50,
+    "LifeModifier": 1.12,
+    "BaseGold": 40,
+    "GoldModifier": 1.12,
+    "SpawnChance": 0.05
+  }
+]
